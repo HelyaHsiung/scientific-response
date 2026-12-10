@@ -131,6 +131,8 @@ claude plugin install scientific-response@scientific-response
 npx skills add HelyaHsiung/scientific-response --global
 ```
 
+![](example.png)
+
 ---
 
 ## 许可证
