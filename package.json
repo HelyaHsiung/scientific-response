@@ -1,0 +1,22 @@
+{
+  "name": "scientific-response",
+  "version": "1.0.0",
+  "description": "Publication-grade academic prose guard and skill for Antigravity, Claude Code, and Codex.",
+  "author": "HelyaHsiung",
+  "license": "MIT",
+  "homepage": "https://github.com/HelyaHsiung/scientific-response",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HelyaHsiung/scientific-response.git"
+  },
+  "keywords": [
+    "agent-skills",
+    "antigravity",
+    "codex",
+    "claude-code",
+    "academic-writing",
+    "scientific-prose",
+    "latex",
+    "research"
+  ]
+}

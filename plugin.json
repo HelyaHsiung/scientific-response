@@ -1,0 +1,23 @@
+{
+  "name": "scientific-response",
+  "version": "1.0.0",
+  "description": "Enforce rigorous, publication-grade academic prose in AI responses by eliminating fragmented bullet points, standardizing mathematical notation, and ensuring cohesive paragraph-level reasoning.",
+  "author": "HelyaHsiung",
+  "homepage": "https://github.com/HelyaHsiung/scientific-response",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/HelyaHsiung/scientific-response.git"
+  },
+  "keywords": [
+    "academic-writing",
+    "scientific-response",
+    "anti-bullet-points",
+    "paper-drafting",
+    "latex-math",
+    "peer-review",
+    "antigravity-plugin",
+    "codex-plugin",
+    "claude-plugin"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,20 @@
+{
+  "name": "scientific-response",
+  "displayName": "Scientific Response (学术性回答)",
+  "version": "1.0.0",
+  "description": "Enforce rigorous, publication-grade academic prose in AI responses by eliminating fragmented bullet points, standardizing mathematical notation, and ensuring cohesive paragraph-level reasoning.",
+  "author": {
+    "name": "HelyaHsiung",
+    "url": "https://github.com/HelyaHsiung"
+  },
+  "homepage": "https://github.com/HelyaHsiung/scientific-response",
+  "repository": "https://github.com/HelyaHsiung/scientific-response",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "academic-writing",
+    "scientific-prose",
+    "anti-bullet-points"
+  ],
+  "skills": "./skills/"
+}
