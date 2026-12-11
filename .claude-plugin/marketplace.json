@@ -9,6 +9,7 @@
   "plugins": [
     {
       "name": "scientific-response",
+      "version": "1.0.1",
       "source": "./",
       "description": "Publication-grade academic responses with cohesive natural paragraphs, disciplined formula typesetting, and strict Author-Year citations."
     }

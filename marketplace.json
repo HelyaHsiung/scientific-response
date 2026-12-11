@@ -1,6 +1,6 @@
 {
   "name": "scientific-response",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Publication-grade academic responses with cohesive natural paragraphs, disciplined formula typesetting, and strict Author-Year citations.",
   "owner": {
     "name": "HelyaHsiung"
@@ -8,6 +8,7 @@
   "plugins": [
     {
       "name": "scientific-response",
+      "version": "1.0.1",
       "source": "./",
       "description": "Transforms conversational AI outputs into formal, publication-ready academic literature without bullet points or superficial analogies."
     }

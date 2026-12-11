@@ -1,8 +1,8 @@
 {
   "name": "scientific-response",
   "displayName": "Scientific Response (学术性回答)",
-  "version": "1.0.0",
-  "description": "Enforce rigorous, publication-grade academic prose in AI responses by eliminating fragmented bullet points, standardizing mathematical notation, and ensuring cohesive paragraph-level reasoning.",
+  "version": "1.0.1",
+  "description": "Enforce rigorous, publication-grade academic prose in AI responses by eliminating fragmented bullet points, avoiding tautological padding, standardizing mathematical notation, and ensuring cohesive paragraph-level reasoning.",
   "author": {
     "name": "HelyaHsiung",
     "url": "https://github.com/HelyaHsiung"
