@@ -127,6 +127,10 @@ claude plugin install scientific-response@scientific-response
 
 ---
 
+<div align="center">
+  <img src="example.png" />
+</div>
+
 ### 4. 通用 Agent Skills CLI (Cross-Platform)
 
 如果你的开发环境支持开放的 [Agent Skills 规范](https://github.com/agent-skills/standard)（广泛支持各类兼容 Agent 终端）：
