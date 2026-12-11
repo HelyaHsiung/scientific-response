@@ -61,7 +61,7 @@
 
 ## 跨平台安装指南 (Installation)
 
-本插件严格遵照 **Agent Skills Standard** 与各大 AI Coding Agent 官方插件规范构建，现已全面测试并支持 **Antigravity**、**Codex CLI** 与 **Claude Code**。
+本插件严格遵照 **Agent Skills Standard** 与各大 AI Coding Agent 官方插件规范构建，现已全面测试并支持 **Antigravity**、**Codex / ChatGPT** 与 **Claude Code**。
 
 ### 1. Google Antigravity (AGY)
 
@@ -88,7 +88,7 @@ cp -r scientific-response/skills/scientific-response ~/.gemini/config/skills/
 
 ---
 
-### 2. OpenAI Codex CLI
+### 2. OpenAI ChatGPT / Codex
 
 将本仓库添加至 Codex 本地市场源并完成安装：
 
